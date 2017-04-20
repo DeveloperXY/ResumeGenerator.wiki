@@ -23,3 +23,8 @@ public class MyResume extends CV {
 
 }
 ~~~~
+
+
+***
+
+P.S: if you don't annotate your class with `@PersonalInfo`, an `IllegalArgumentException` will be thrown.
