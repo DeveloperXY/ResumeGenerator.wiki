@@ -24,6 +24,10 @@ public class MyResume extends CV {
 }
 ~~~~
 
+Generated resume:
+
+![Output](http://imgur.com/FzQhT8N)
+
 
 ***
 
