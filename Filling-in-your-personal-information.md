@@ -20,7 +20,9 @@ To fill in personal information, use the @PersonalInfo annotation that accepts 6
         phoneNumber = "+212694363053"
 )
 public class MyResume extends CV {
-
+    public static void main(String[] args) {
+        new MyResume().build();
+    }
 }
 ~~~~
 
