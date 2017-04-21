@@ -16,7 +16,7 @@ import com.developerxy.resume.section.personal.PersonalInfo;
 
 @PersonalInfo(
         ownerName = "Mohammed Aouf ZOUAG",
-        avatar = "images/avatar.jpg",
+        avatar = "images/avatar.jpg", // Must be placed within /generated/resources
         ownerDescription = "Développeur Java/Android",
         email = "mohammedaoufzouag@outlook.com",
         website = "www.developerxy.io",
@@ -29,7 +29,10 @@ public class MyResume extends CV {
 }
 ~~~~
 
-Generated resume:
+A few keynotes:
+- The resume by default will be generated & put in the **/generated** directory. 
+- The API looks by default under the **/generated/resources** directory for any resources to be used. So in order to use a profile image on the resume, it should be placed within the above mentionned directory; we will see afterwards how you can change this default behavior.
+- The genrated resume file has a default name of **index.html**
 
 ![Output](images/personalInfo.PNG)
 
