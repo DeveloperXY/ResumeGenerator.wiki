@@ -16,7 +16,7 @@ import com.developerxy.resume.section.personal.PersonalInfo;
 
 @PersonalInfo(
         ownerName = "Mohammed Aouf ZOUAG",
-        avatar = "images/avatar.jpg",
+        avatar = "images/avatar.jpg", // Must be placed within /generated/resources
         ownerDescription = "Développeur Java/Android",
         email = "mohammedaoufzouag@outlook.com",
         website = "www.developerxy.io",
