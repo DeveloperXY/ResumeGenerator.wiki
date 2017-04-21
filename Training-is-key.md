@@ -1,4 +1,5 @@
-The training section is managed by the `@Trainings` annotation, which accepts an array of `@Training`; each annotation for each training. The `@Training` annotation takes 2 values:
+The training section is managed by the `@Trainings` annotation, which accepts an optional `String` that represents the section's label to be displayed, & an array of `@Training`; each annotation for each training. 
+The `@Training` annotation takes 2 values:
 1. **when**: when was this training acquired.
 2. **description**: a small description of the training.
 
