@@ -1,4 +1,6 @@
-To create the **Experiences** section, use the `@Experiences` annotation, which in turn accepts an array of `@Experience` annotations. The `@Experience` annotations takes 3 values:
+To create the **Experiences** section, use the `@Experiences` annotation, which in turn accepts an optional String argument named label that represents the section's label to be displayed, & an array of `@Experience` annotations. 
+
+The `@Experience` annotations takes 3 values:
 
 1. **title**: the label for the experience.
 2. **when**: the period of time when this experience was acquired.
