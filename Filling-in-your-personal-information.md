@@ -29,7 +29,7 @@ public class MyResume extends CV {
 }
 ~~~~
 
-Generated resume:
+The resume will be generated u
 
 ![Output](images/personalInfo.PNG)
 
