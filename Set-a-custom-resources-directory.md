@@ -1,4 +1,4 @@
-To locate your resources, the API looks them up by default under the /resources directory, that **should** be located under the home directory. But as you may change it, you will have 2 options so as not to break the resources' lookup process:
+To locate your resources, the API looks them up by default under the **/resources** directory, that **should** be located under the home directory. But as you may change it, you will have 2 options so as not to break the resources' lookup process:
 
 1. Create a **/resources** directory under your new, custom home directory
 2. Use the `@ResourceRepository` annotation to explicitly specify a custom resources directory
