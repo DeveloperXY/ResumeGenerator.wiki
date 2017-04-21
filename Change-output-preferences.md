@@ -15,4 +15,4 @@ public class MyResume extends CV {
 ~~~~
 
 This will result in generating the resume to the **/home/resume.html** path. 
-In this case, you should also consider using the `@ResourceRepository` annotation to specify the directory where to locate your resources, or create a **resources** directory under **/home** to be used default.
+In this case, you should also consider using the `@ResourceRepository` annotation to specify the directory where to locate your resources, or create a **resources** directory under **/home** to be used by default.
