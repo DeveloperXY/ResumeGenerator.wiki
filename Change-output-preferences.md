@@ -13,3 +13,5 @@ public class MyResume extends CV {
 }
 
 ~~~~
+
+This will result in generating the resume to the following path: **/home/resume.html**
