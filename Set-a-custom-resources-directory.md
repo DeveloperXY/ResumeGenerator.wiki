@@ -5,7 +5,7 @@ To locate your resources, the API looks them up by default under the **/resource
 
 `@ResourceRepository` takes one `String` argument that specifies the path to the new resources directory.
 
-Usage Example
+# Usage Example
 
 ~~~~
 import com.developerxy.resume.util.ResourceRepository;
