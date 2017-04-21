@@ -11,6 +11,9 @@ To fill in personal information, use the @PersonalInfo annotation that accepts 6
 # Usage example:
 
 ~~~~
+import com.developerxy.resume.CV;
+import com.developerxy.resume.section.personal.PersonalInfo;
+
 @PersonalInfo(
         ownerName = "Mohammed Aouf ZOUAG",
         avatar = "images/avatar.jpg",
