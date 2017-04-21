@@ -34,7 +34,7 @@ import com.developerxy.resume.section.training.Trainings;
         @Project(name = "Naval Battles", description = "un jeu 2D réalisé avec le langage C & les libraries SDL & FMOD."),
         @Project(name = "Tic-Swing-Toe", description = "un jeu de morpions avec intelligence artificielle, en Java Swing."),
         @Project(name = "TTT", description = "un jeu de morpions multijoueur en temps réel pour Android avec Socket.io"),
-        @Project(name = "KivyWeatherApp", description = "une application météo cross-platforme réalisée avec Python2.x & le bibliothèque Kivy.")
+        @Project(name = "KivyWeatherApp", description = "une application météo cross-platforme réalisée avec Python2.x & la bibliothèque Kivy.")
 })
 public class MyResume extends CV {
     public static void main(String[] args) {
