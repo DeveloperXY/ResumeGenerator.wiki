@@ -33,4 +33,5 @@ public class MyResume extends CV {
 ~~~~
 
 Generated resume:
+
 ![Output](images/experiences.PNG)
