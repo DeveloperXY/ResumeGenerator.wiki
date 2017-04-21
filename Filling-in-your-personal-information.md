@@ -11,6 +11,9 @@ To fill in personal information, use the @PersonalInfo annotation that accepts 6
 # Usage example:
 
 ~~~~
+import com.developerxy.resume.CV;
+import com.developerxy.resume.section.personal.PersonalInfo;
+
 @PersonalInfo(
         ownerName = "Mohammed Aouf ZOUAG",
         avatar = "images/avatar.jpg",
@@ -20,13 +23,15 @@ To fill in personal information, use the @PersonalInfo annotation that accepts 6
         phoneNumber = "+212694363053"
 )
 public class MyResume extends CV {
-
+    public static void main(String[] args) {
+        new MyResume().build();
+    }
 }
 ~~~~
 
 Generated resume:
 
-![Output](http://imgur.com/FzQhT8N)
+![Output](images/personalInfo.PNG)
 
 
 ***
